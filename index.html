@@ -1,0 +1,88 @@
+<!DOCTYPE HTML> 
+<HTML lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Latihan Markup - Skintific</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css"/>
+    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick-theme.css"/>
+</head>
+<body>
+    <div id="wrapper">
+        <div id="header">
+            <img src="p.jpg.jpg" alt="logo"/> 
+            <ul id="menu-utama">
+                <li><a href="">Home</a></li>
+                <li><a href="">Tutorial</a></li>
+                <li><a href="">Video</a></li>
+            </ul>
+            <form>
+                <input type="text" name="search" placeholder="Cari..." />
+            </form>
+        </div>
+
+        <div class="slider-skintific">
+            <div><img src="skintific.jpg.jpg" alt="Banner 1"></div>
+            <div><img src="Praduk1.jpg.jpg" alt="Banner 2"></div>
+            <div><img src="Praduk4.jpg.jpg" alt="Banner 3"></div>
+        </div>
+
+        <div id="daftar-artikel">    
+            <div class="artikel">
+                <img src="Praduk1.jpg.jpg" alt="PEELING SERUM" />
+                <div class="konten-teks">
+                    <h1>PEELING SERUM</h1>
+                    <b>Feb 12, 2007</b><b>Views: 3,487,497</b>
+                    <p>Mengeksfoliasi sel kulit mati untuk kulit halus dan bersih.</p>
+                </div>
+            </div>
+
+            <div class="artikel">
+                <img src="Praduk4.jpg.jpg" alt="ALL IN LIP TREATMENT" />
+                <div class="konten-teks">
+                    <h1>ALL IN LIP TREATMENT</h1>
+                    <b>Feb 12, 2007</b><b>Views: 3,487,497</b>
+                    <p>Mencerahkan warna bibir dan melembabkan secara alami.</p>
+                </div>
+            </div>
+        </div> 
+
+        <div id="sidebar">
+            <h2>Who we are?</h2>
+            <p>Skintific adalah brand skincare yang menyediakan produk seperti peeling serum, 
+               all in lip treatment, dan lainnya untuk memperkuat skin barrier.</p>
+            
+            <h2>Artikel Kategori</h2>
+            <ul>
+                <li><a href="">HTML dan CSS</a></li>
+                <li><a href="">Javascript</a></li>
+                <li><a href="">Photoshop</a></li>
+                <li><a href="">Inspirasi</a></li>
+                <li><a href="">Berita</a></li>
+                <li><a href="">Off Topic</a></li>
+            </ul>
+        </div>  
+
+        <div id="footer">
+            <p>&copy; 2026 SKINTIFIC - All Rights Reserved</p>
+        </div>
+
+    </div>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js"></script>
+    <script>
+        $(document).ready(function(){
+            $('.slider-skintific').slick({
+                autoplay: true,
+                autoplaySpeed: 2000,
+                dots: true,
+                arrows: false,
+                infinite: true,
+                fade: true,
+                cssEase: 'linear'
+            });
+        });
+    </script>
+</body>
+</html>
